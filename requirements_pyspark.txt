@@ -1,6 +1,6 @@
 # PySpark Comprehensive Tutorial Requirements
 # Core PySpark and dependencies
-pyspark>=3.5.0
+pyspark>=3.5.2
 py4j>=0.10.9
 
 # Data manipulation and analysis
